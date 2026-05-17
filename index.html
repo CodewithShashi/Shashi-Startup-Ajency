@@ -1,0 +1,1124 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeSmasher.ai - Remote Software Development Agency | 2-10 Teams</title>
+    <link rel="icon" href="images/logo.png" type="image/png">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top"> 
+        <div class="container">
+            <div class="navbar-wrapper">
+                <div class="navbar-header">
+                    <a class="navbar-brand" href="#home"> 
+                        <div class="brand-logo">
+                            <img src="images/logo.png" alt="CodeSmasher.ai" class="brand-logo-img" width="44" height="44">
+                            <div class="brand-logo-copy">
+                                <span class="brand-text">CodeSmasher<span class="brand-dot">.</span>ai</span>
+                                <span class="brand-tagline">Remote Software Development Agency</span>
+                            </div>
+                        </div>
+                    </a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" id="servicesDropdown">
+                                Services <i class="bi bi-chevron-up ms-1 dropdown-icon"></i>
+                            </a>
+                            <div class="dropdown-menu dropdown-modern">
+                                <div class="dropdown-grid">
+                                    <a class="dropdown-item" href="#services"><i class="bi bi-code-slash"></i> Web Development</a>
+                                    <a class="dropdown-item" href="#services"><i class="bi bi-palette"></i> UI/UX Design</a>
+                                    <a class="dropdown-item" href="#services"><i class="bi bi-diagram-3"></i> Funnels Development</a>
+                                    <a class="dropdown-item" href="#services"><i class="bi bi-layout-text-window"></i> Custom Website Dev</a>
+                                    <a class="dropdown-item" href="#services"><i class="bi bi-tools"></i> Low-code / No-code</a>
+                                    <a class="dropdown-item" href="#services"><i class="bi bi-search"></i> SEO & SaaS SEO</a>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" id="aboutDropdown">
+                                About <i class="bi bi-chevron-up ms-1 dropdown-icon"></i>
+                            </a>
+                            <div class="dropdown-menu dropdown-modern">
+                                <div class="dropdown-grid">
+                                    <a class="dropdown-item" href="#about"><i class="bi bi-info-circle"></i> About Us</a>
+                                    <a class="dropdown-item" href="#teams"><i class="bi bi-people"></i> Our Teams</a>
+                                    <a class="dropdown-item" href="#reviews"><i class="bi bi-chat-dots"></i> Client Reviews</a>
+                                    <a class="dropdown-item" href="#contact"><i class="bi bi-telephone"></i> Contact</a>
+                                </div>
+                            </div>
+                        </li>
+                        <!-- <li class="nav-item">
+                            <a class="nav-link" href="#faq">FAQ</a>
+                        </li> -->
+                        <li class="nav-item">
+                            <a class="nav-link" href="careers.html">Careers</a>
+                        </li>   
+                        <!-- <li class="nav-item d-none d-lg-block">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li> --> 
+                        <li class="nav-item nav-item-cta">
+                            <a class="nav-link btn-contact" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-background" aria-hidden="true">
+            <div class="hero-gradient"></div>
+            <div class="hero-tech-grid"></div>
+            <canvas class="hero-tech-canvas" id="heroTechCanvas"></canvas>
+            <svg class="hero-network" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+                <defs>
+                    <linearGradient id="heroLineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="rgba(46, 204, 113, 0)" />
+                        <stop offset="50%" stop-color="rgba(46, 204, 113, 0.6)" />
+                        <stop offset="100%" stop-color="rgba(26, 188, 156, 0)" />
+                    </linearGradient>
+                </defs>
+                <g class="hero-network-lines">
+                    <line x1="120" y1="180" x2="320" y2="280" />
+                    <line x1="320" y1="280" x2="520" y2="200" />
+                    <line x1="520" y1="200" x2="720" y2="320" />
+                    <line x1="720" y1="320" x2="920" y2="240" />
+                    <line x1="320" y1="280" x2="480" y2="420" />
+                    <line x1="520" y1="200" x2="640" y2="480" />
+                    <line x1="200" y1="520" x2="480" y2="420" />
+                    <line x1="480" y1="420" x2="720" y2="320" />
+                    <line x1="640" y1="480" x2="880" y2="560" />
+                    <line x1="920" y1="240" x2="1040" y2="400" />
+                </g>
+                <g class="hero-network-nodes">
+                    <circle cx="120" cy="180" r="6" />
+                    <circle cx="320" cy="280" r="8" />
+                    <circle cx="520" cy="200" r="7" />
+                    <circle cx="720" cy="320" r="9" />
+                    <circle cx="920" cy="240" r="6" />
+                    <circle cx="480" cy="420" r="8" />
+                    <circle cx="640" cy="480" r="7" />
+                    <circle cx="200" cy="520" r="6" />
+                    <circle cx="880" cy="560" r="7" />
+                    <circle cx="1040" cy="400" r="6" />
+                </g>
+            </svg>
+            <div class="hero-tech-symbols">
+                <span class="tech-symbol tech-symbol-1">&lt;/&gt;</span>
+                <span class="tech-symbol tech-symbol-2">{ }</span>
+                <span class="tech-symbol tech-symbol-3">API</span>
+                <span class="tech-symbol tech-symbol-4">git</span>
+                <span class="tech-symbol tech-symbol-5">01</span>
+                <span class="tech-symbol tech-symbol-6">SaaS</span>
+                <span class="tech-symbol tech-symbol-7">()</span>
+                <span class="tech-symbol tech-symbol-8">dev</span>
+            </div>
+            <div class="hero-particles"></div>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-10 mx-auto text-center">
+                    <div class="hero-badge fade-in-up">Remote Software Development Agency</div>
+                    <h1 class="hero-title fade-in-up" style="animation-delay: 0.1s;">
+                        SCALABLE REMOTE TEAMS<br>
+                        <span class="gradient-text">FOR YOUR SOFTWARE PROJECTS</span>
+                    </h1>
+                    <p class="hero-description fade-in-up" style="animation-delay: 0.2s;">
+                        We provide dedicated remote software development teams of 2-10 developers tailored to your project needs. 
+                        From startups to enterprise solutions, our agile teams deliver high-quality software development services 
+                        with transparent communication and proven methodologies.
+                    </p>
+                    <div class="hero-buttons fade-in-up" style="animation-delay: 0.3s;">
+                        <a href="#services" class="btn btn-primary btn-lg me-3 mb-3">Explore Services</a>
+                        <a href="#contact" class="btn btn-outline-primary btn-lg mb-3">Get Started</a>
+                    </div>
+                    <div class="hero-stats fade-in-up" style="animation-delay: 0.4s;">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="2">0</div>
+                            <div class="stat-label">Min Teams</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="10">0</div>
+                            <div class="stat-label">Max Teams</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="98">0</div>
+                            <div class="stat-label">Satisfaction</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Development Team Section -->
+    <section class="seo-team-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="section-badge">Our Mission</div>
+                    <h2 class="section-title">Remote Software Development Teams You Can Trust</h2>
+                    <p class="section-subtitle">Scalable Teams of 2-10 Developers for Your Projects</p>
+                    <p class="section-text">
+                        We provide dedicated remote software development teams tailored to your project needs. Whether you need 
+                        a small team of 2-3 developers or a larger team of up to 10, we assemble the right mix of skills and 
+                        expertise to deliver your software projects on time and within budget.
+                    </p>
+                    <p class="section-text">
+                        When you work with CodeSmasher.ai, you get more than a development agency. You get a dedicated remote 
+                        team that works as an extension of your company, committed to your long-term success and growth.
+                    </p>
+                    <a href="#contact" class="btn btn-primary btn-lg mt-4">Build Your Remote Team</a>
+                </div>
+                <div class="col-lg-6">
+                    <div class="feature-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <h4>Web Development</h4>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="bi bi-palette"></i>
+                            </div>
+                            <h4>UI/UX Design</h4>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="bi bi-diagram-3"></i>
+                            </div>
+                            <h4>Funnels Development</h4>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon">
+                                <i class="bi bi-tools"></i>
+                            </div>
+                            <h4>Low-code/No-code</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge">What We Offer</div>
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="section-description">
+                        We provide comprehensive remote software development services with dedicated teams of 2-10 developers. 
+                        From web development to UI/UX design, our services are designed to solve real problems and deliver long-term results.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-number">01</div>
+                        <div class="service-icon">
+                            <i class="bi bi-code-slash"></i>
+                        </div>
+                        <h3 class="service-title">Web Development</h3>
+                        <p class="service-description">
+                            Build modern, responsive websites with cutting-edge technologies that deliver exceptional user experiences and performance.
+                        </p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-number">02</div>
+                        <div class="service-icon">
+                            <i class="bi bi-palette"></i>
+                        </div>
+                        <h3 class="service-title">UI/UX Design</h3>
+                        <p class="service-description">
+                            Create intuitive and beautiful user interfaces that enhance user engagement and drive conversions through thoughtful design.
+                        </p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-number">03</div>
+                        <div class="service-icon">
+                            <i class="bi bi-diagram-3"></i>
+                        </div>
+                        <h3 class="service-title">Funnels Development</h3>
+                        <p class="service-description">
+                            Design and develop high-converting sales funnels that guide your customers through the perfect journey from awareness to purchase.
+                        </p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-number">04</div>
+                        <div class="service-icon">
+                            <i class="bi bi-layout-text-window"></i>
+                        </div>
+                        <h3 class="service-title">Custom Website Development</h3>
+                        <p class="service-description">
+                            Tailored website solutions built to your exact specifications, ensuring your unique brand identity and business needs are perfectly represented.
+                        </p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-number">05</div>
+                        <div class="service-icon">
+                            <i class="bi bi-tools"></i>
+                        </div>
+                        <h3 class="service-title">Low-code No-code Development</h3>
+                        <p class="service-description">
+                            Rapidly build and deploy applications using low-code and no-code platforms, reducing development time and costs while maintaining quality.
+                        </p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="service-card">
+                        <div class="service-number">06</div>
+                        <div class="service-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <h3 class="service-title">SEO & SaaS SEO</h3>
+                        <p class="service-description">
+                            Optimize your website for search engines to improve visibility and drive organic traffic, helping your business grow online.
+                        </p>
+                        <a href="#" class="service-link">
+                            Learn More <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Drives Us Section -->
+    <section class="drives-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge">Our Values</div>
+                    <h2 class="section-title">What Drives Us</h2>
+                    <p class="section-description">
+                        Our values aren't just words; they're the principles that guide every decision we make.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="drive-card">
+                        <div class="drive-number">01</div>
+                        <div class="drive-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <h3 class="drive-title">Discovery & Research</h3>
+                        <p class="drive-description">
+                            We start by understanding your business, your audience, and your goals through comprehensive research and analysis.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="drive-card">
+                        <div class="drive-number">02</div>
+                        <div class="drive-icon">
+                            <i class="bi bi-gear"></i>
+                        </div>
+                        <h3 class="drive-title">Foundation & Setup</h3>
+                        <p class="drive-description">
+                            Building a solid technical foundation that ensures your website is optimized for search engines from the ground up.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="drive-card">
+                        <div class="drive-number">03</div>
+                        <div class="drive-icon">
+                            <i class="bi bi-diagram-3"></i>
+                        </div>
+                        <h3 class="drive-title">Topical Mapping</h3>
+                        <p class="drive-description">
+                            Creating comprehensive content strategies that cover all aspects of your industry and target keywords.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="drive-card">
+                        <div class="drive-number">04</div>
+                        <div class="drive-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h3 class="drive-title">Local Optimization</h3>
+                        <p class="drive-description">
+                            Optimizing your online presence to attract local customers and dominate local search results.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="drive-card">
+                        <div class="drive-number">05</div>
+                        <div class="drive-icon">
+                            <i class="bi bi-trophy"></i>
+                        </div>
+                        <h3 class="drive-title">Authority Growth</h3>
+                        <p class="drive-description">
+                            Building your brand's authority through strategic content, backlinks, and industry recognition.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="drive-card">
+                        <div class="drive-number">06</div>
+                        <div class="drive-icon">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                        <h3 class="drive-title">Tracking & Scaling</h3>
+                        <p class="drive-description">
+                            Continuous monitoring and optimization to scale your success and achieve sustainable growth.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="section-badge">Who We Are</div>
+                    <h2 class="section-title">About CodeSmasher.ai</h2>
+                    <p class="section-text">
+                        CodeSmasher.ai is a remote software development agency specializing in providing dedicated development teams 
+                        of 2-10 developers. We combine technical expertise with agile methodologies to help businesses build scalable 
+                        software solutions and achieve their digital transformation goals.
+                    </p>
+                    <div class="quote-box">
+                        <div class="quote-icon">
+                            <i class="bi bi-quote"></i>
+                        </div>
+                        <p class="quote-text">
+                            When you work with CodeSmasher.ai, you get more than a development agency. You get a dedicated remote 
+                            team of 2-10 developers committed to your long-term success.
+                        </p>
+                    </div>
+                    <div class="about-features">
+                        <div class="about-feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Remote teams of 2-10 developers</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Proven track record of successful projects</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Expert team of software professionals</span>
+                        </div>
+                        <div class="about-feature-item">
+                            <i class="bi bi-check-circle-fill"></i>
+                            <span>Customized solutions for your business</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image-wrapper">
+                        <div class="about-stats-card">
+                            <div class="stat-card-item">
+                                <div class="stat-card-number">500+</div>
+                                <div class="stat-card-label">Projects Completed</div>
+                            </div>
+                            <div class="stat-card-item">
+                                <div class="stat-card-number">98%</div>
+                                <div class="stat-card-label">Client Satisfaction</div>
+                            </div>
+                        <div class="stat-card-item">
+                            <div class="stat-card-number">2-10</div>
+                            <div class="stat-card-label">Team Size Range</div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Section -->
+    <section class="why-choose-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge">Why Choose Us</div>
+                    <h2 class="section-title">Why Choose CodeSmasher.ai</h2>
+                    <p class="section-description">
+                        We focus on providing scalable remote development teams that deliver high-quality software solutions. 
+                        Our approach combines technical expertise with agile methodologies to help your business succeed.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="bi bi-bullseye"></i>
+                        </div>
+                        <h3 class="why-title">Data-Driven & Future Focused</h3>
+                        <p class="why-description">
+                            We use advanced analytics and data insights to inform every decision and strategy.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <h3 class="why-title">Full-Stack Development Teams</h3>
+                        <p class="why-description">
+                            From frontend to backend, we provide complete development teams with all necessary skills.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="bi bi-trophy"></i>
+                        </div>
+                        <h3 class="why-title">Proven Success Across Industries</h3>
+                        <p class="why-description">
+                            Our strategies have delivered results for businesses in various sectors and markets.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">
+                            <i class="bi bi-people"></i>
+                        </div>
+                        <h3 class="why-title">Partnerships Mindset</h3>
+                        <p class="why-description">
+                            We work as an extension of your team, building long-term relationships based on trust.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Teams Section -->
+    <section id="teams" class="teams-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge">Our Teams</div>
+                    <h2 class="section-title">Meet Our Team</h2>
+                    <p class="section-description">
+                        Our remote development teams consist of experienced professionals dedicated to delivering 
+                        exceptional results for your projects.
+                    </p>
+                </div>
+            </div>
+            <!-- Desktop & Mobile: Unified Carousel -->
+            <div class="team-slider-wrapper">
+                <div id="teamCarousel" class="carousel slide" data-bs-ride="false">
+                    <div class="carousel-inner">
+                        <!-- Desktop Slide 1 / Mobile Slide 1: John, Sarah, Michael -->
+                        <div class="carousel-item active">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12 col-lg-4">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">John Smith</h3>
+                                        <p class="team-member-designation">Senior Full-Stack Developer</p>
+                                        <a href="https://linkedin.com/in/johnsmith" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 d-none d-lg-block">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Sarah Johnson</h3>
+                                        <p class="team-member-designation">UI/UX Designer</p>
+                                        <a href="https://linkedin.com/in/sarahjohnson" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 d-none d-lg-block">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Michael Chen</h3>
+                                        <p class="team-member-designation">Backend Developer</p>
+                                        <a href="https://linkedin.com/in/michaelchen" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Slide 2: Sarah Johnson -->
+                        <div class="carousel-item d-lg-none">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Sarah Johnson</h3>
+                                        <p class="team-member-designation">UI/UX Designer</p>
+                                        <a href="https://linkedin.com/in/sarahjohnson" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Slide 3: Michael Chen -->
+                        <div class="carousel-item d-lg-none">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Michael Chen</h3>
+                                        <p class="team-member-designation">Backend Developer</p>
+                                        <a href="https://linkedin.com/in/michaelchen" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Desktop Slide 2 / Mobile Slide 4: Emily, David, Lisa -->
+                        <div class="carousel-item">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12 col-lg-4">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Emily Rodriguez</h3>
+                                        <p class="team-member-designation">DevOps Engineer</p>
+                                        <a href="https://linkedin.com/in/emilyrodriguez" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 d-none d-lg-block">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">David Williams</h3>
+                                        <p class="team-member-designation">Frontend Developer</p>
+                                        <a href="https://linkedin.com/in/davidwilliams" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 d-none d-lg-block">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Lisa Anderson</h3>
+                                        <p class="team-member-designation">QA Engineer</p>
+                                        <a href="https://linkedin.com/in/lisaanderson" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Slide 5: David Williams -->
+                        <div class="carousel-item d-lg-none">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">David Williams</h3>
+                                        <p class="team-member-designation">Frontend Developer</p>
+                                        <a href="https://linkedin.com/in/davidwilliams" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Slide 6: Lisa Anderson -->
+                        <div class="carousel-item d-lg-none">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Lisa Anderson</h3>
+                                        <p class="team-member-designation">QA Engineer</p>
+                                        <a href="https://linkedin.com/in/lisaanderson" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Desktop Slide 3 / Mobile Slide 7: Robert, Jessica, James -->
+                        <div class="carousel-item">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12 col-lg-4">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Robert Taylor</h3>
+                                        <p class="team-member-designation">Tech Lead</p>
+                                        <a href="https://linkedin.com/in/roberttaylor" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 d-none d-lg-block">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Jessica Martinez</h3>
+                                        <p class="team-member-designation">Project Manager</p>
+                                        <a href="https://linkedin.com/in/jessicamartinez" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-lg-4 d-none d-lg-block">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">James Brown</h3>
+                                        <p class="team-member-designation">Full-Stack Developer</p>
+                                        <a href="https://linkedin.com/in/jamesbrown" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Slide 8: Jessica Martinez -->
+                        <div class="carousel-item d-lg-none">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">Jessica Martinez</h3>
+                                        <p class="team-member-designation">Project Manager</p>
+                                        <a href="https://linkedin.com/in/jessicamartinez" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Mobile Slide 9: James Brown -->
+                        <div class="carousel-item d-lg-none">
+                            <div class="row g-4 justify-content-center team-carousel-row">
+                                <div class="col-12">
+                                    <div class="team-member-card">
+                                        <div class="team-member-avatar">
+                                            <i class="bi bi-person-circle"></i>
+                                        </div>
+                                        <h3 class="team-member-name">James Brown</h3>
+                                        <p class="team-member-designation">Full-Stack Developer</p>
+                                        <a href="https://linkedin.com/in/jamesbrown" target="_blank" class="team-member-linkedin">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#teamCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#teamCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="1" aria-label="Slide 2" class="d-lg-none"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="2" aria-label="Slide 3" class="d-lg-none"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="4" aria-label="Slide 5" class="d-lg-none"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="5" aria-label="Slide 6" class="d-lg-none"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="7" aria-label="Slide 8" class="d-lg-none"></button>
+                        <button type="button" data-bs-target="#teamCarousel" data-bs-slide-to="8" aria-label="Slide 9" class="d-lg-none"></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Reviews Section -->
+    <section id="reviews" class="reviews-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge">Client Reviews</div>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                    <p class="section-description">
+                        Don't just take our word for it. Here's what our clients have to say about working with our remote development teams.
+                    </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card">
+                        <div class="review-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">
+                            "CodeSmasher.ai provided us with an excellent team of 5 developers. They integrated seamlessly 
+                            with our workflow and delivered our project ahead of schedule. Highly recommended!"
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="bi bi-person-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4 class="author-name">Sarah Johnson</h4>
+                                <p class="author-role">CEO, TechStart Inc.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card">
+                        <div class="review-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">
+                            "Working with their remote team was a game-changer for us. The communication was excellent, 
+                            and the quality of work exceeded our expectations. We'll definitely work with them again."
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="bi bi-person-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4 class="author-name">Michael Chen</h4>
+                                <p class="author-role">CTO, Digital Solutions</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="review-card">
+                        <div class="review-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="review-text">
+                            "The team of 8 developers they assembled for our enterprise project was outstanding. 
+                            Professional, skilled, and always available. They truly became an extension of our team."
+                        </p>
+                        <div class="review-author">
+                            <div class="author-avatar">
+                                <i class="bi bi-person-circle"></i>
+                            </div>
+                            <div class="author-info">
+                                <h4 class="author-name">Emily Rodriguez</h4>
+                                <p class="author-role">VP Engineering, Global Corp</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <div class="section-badge">Got Questions?</div>
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-description">
+                        Find answers to common questions about our services and how we can help your business grow.
+                    </p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                    What is your brand name?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" 
+                                 data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our brand name is <strong>CodeSmasher.ai</strong>. We are a remote software development 
+                                    agency providing dedicated teams of 2-10 developers for your software projects.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                    What services do you offer?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" 
+                                 data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We offer remote software development teams of 2-10 developers, web development, UI/UX design, 
+                                    funnels development, custom website development, and low-code/no-code solutions tailored to your business needs.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                    How do your remote development teams work?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" 
+                                 data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We assemble dedicated remote development teams of 2-10 developers based on your project requirements. 
+                                    Our teams work as an extension of your company, using agile methodologies, transparent communication, 
+                                    and proven development practices to deliver high-quality software solutions.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                                    What makes your remote development teams effective?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" 
+                                 data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Our remote development teams are effective because we combine years of experience with modern 
+                                    development practices, continuous learning, agile methodologies, and a commitment to delivering 
+                                    high-quality software solutions on time and within budget.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" 
+                                        data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                                    How can I get started?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" 
+                                 data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Getting started is easy! Simply contact us through our "Get Started" button, and 
+                                    our team will schedule a consultation to discuss your project requirements and assemble 
+                                    the perfect remote development team of 2-10 developers for your needs.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <div class="section-badge">Get In Touch</div>
+                    <h2 class="section-title-white">Start Your Transformation</h2>
+                    <p class="section-text-white">
+                        Don't let your competitors get ahead. Let's talk about building your remote development team today.
+                    </p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="bi bi-envelope"></i>
+                            <span>hello@codesmasher.ai</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="bi bi-telephone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="contact-form-wrapper">
+                        <h3 class="form-title">Get Your Free Audit</h3> 
+                        <form class="contact-form">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Full Name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Email ID" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="tel" class="form-control" placeholder="Contact Number" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Company Name" required>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100">Contact Us</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="footer-brand">
+                        <img src="images/logo.png" alt="CodeSmasher.ai" class="footer-logo-img" width="52" height="52">
+                        <h3 class="footer-brand-text">CodeSmasher<span class="brand-dot">.</span>ai</h3>
+                        <p class="footer-text">
+                            Remote software development agency providing dedicated teams of 2-10 developers. 
+                            Trusted partner delivering scalable software solutions.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">Funnels Development</a></li>
+                        <li><a href="#services">Custom Website</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4 mb-lg-0">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li><a href="#faq">FAQ</a></li> 
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h4 class="footer-heading">Contact</h4>
+                    <div class="footer-contact">
+                        <p><i class="bi bi-geo-alt me-2"></i>123 Business Street, Toronto, ON</p>
+                        <p><i class="bi bi-envelope me-2"></i>hello@codesmasher.ai</p>
+                        <p><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p class="footer-copyright">&copy; 2026 CodeSmasher.ai. All rights reserved.</p>
+                    </div>
+                    <div class="col-md-6 text-md-end">
+                        <div class="footer-links-inline">
+                            <a href="#">Privacy Policy</a>
+                            <a href="#">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
